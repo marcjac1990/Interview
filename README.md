@@ -1,6 +1,6 @@
 Welcome! This assignment has two independent tasks that assess different skills:
 debugging a flaky test, and implementing a full-stack integration test suite
-from scratch. Both use *Java 17, Maven, JUnit 5, and Playwright for Java*.
+from scratch. Both use *.NET 8, NUnit, and Playwright for .NET*.
 
 This assignment is provided as a zip file. Extract it and open the resulting
 folder — the two tasks are the subfolders described below.
@@ -18,8 +18,8 @@ test.
 ### 02-full-stack-integration — Build an integration test suite
 
 An e-commerce promo-code flow spans an API, a UI, and a PostgreSQL database.
-The project ships with a Node.js API, a static UI, a Postgres schema, and Java
-test skeletons where every method throws UnsupportedOperationException. Your
+The project ships with a Node.js API, a static UI, a Postgres schema, and C#
+test skeletons where every method throws NotImplementedException. Your
 job: implement the unimplemented methods.
 
 ## Submission
