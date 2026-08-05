@@ -8,14 +8,14 @@ folder — the two tasks are the subfolders described below.
 
 ## Tasks
 
-### (./01-debugging-challenge) — Fix a flaky test
+### 01-debugging-challenge — Fix a flaky test
 
 A CI/CD pipeline test fails intermittently (~40% of the time). The dev team
 claims "the code is fine, it's probably a test problem." Your job: investigate
 using the provided logs and screenshot, find the root cause(s), and fix the
 test.
 
-### (./02-full-stack-integration) — Build an integration test suite
+### 02-full-stack-integration — Build an integration test suite
 
 An e-commerce promo-code flow spans an API, a UI, and a PostgreSQL database.
 The project ships with a Node.js API, a static UI, a Postgres schema, and Java
