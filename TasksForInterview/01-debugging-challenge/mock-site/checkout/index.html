@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Checkout</title>
+  <style>body{font-family:Arial,Helvetica,sans-serif} .discount-applied{display:none;color:green}</style>
+</head>
+<body>
+  <h1>Checkout</h1>
+  <form id="checkout-form">
+    <input id="first-name" />
+    <input id="last-name" />
+    <input id="email" />
+    <input id="address" />
+    <input id="city" />
+    <input id="postal-code" />
+    <input id="discount-code" />
+    <button type="button" id="apply-discount">Apply</button>
+    <div class="discount-applied">Discount applied</div>
+    <div class="final-price">$1,000</div>
+    <div class="discount-badge" style="display:none">-20%</div>
+    <div>
+      <input type="radio" id="payment-method-card" name="pm" checked />
+    </div>
+    <input id="card-number" />
+    <input id="card-expiry" />
+    <input id="card-cvc" />
+    <button type="button" id="place-order">Place order</button>
+  </form>
+  <script>
+    document.getElementById('apply-discount').addEventListener('click', () => {
+      const code = document.getElementById('discount-code').value.trim();
+      if (code === 'SAVE20') {
+        const orig = Number(localStorage.getItem('cart_total') || 1000);
+        const final = orig * 0.8;
+        document.querySelector('.final-price').textContent = '$' + final.toFixed(0);
+        document.querySelector('.discount-applied').style.display = 'block';
+        document.querySelector('.discount-badge').style.display = 'inline-block';
+      }
+    });
+    document.getElementById('place-order').addEventListener('click', () => {
+      window.location.href = '/order-confirmation';
+    });
+    // initialize final price from localStorage
+    const orig = Number(localStorage.getItem('cart_total') || 1000);
+    document.querySelector('.final-price').textContent = '$' + orig.toFixed(0);
+  </script>
+</body>
+</html>
